@@ -1,0 +1,8 @@
+.link {
+    text-decoration: none;
+    color: var(--preto)
+}
+
+.link:hover {
+    transform: scale(1.1); /*efeito de aumentar nome quando passar o mouse o efeito hover */
+}
